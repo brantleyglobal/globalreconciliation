@@ -1,0 +1,16 @@
+name = "globalreconciliation"
+main = "src/index.js"
+compatibility_date = "2025-09-19"
+
+[env.production]
+name = "globalreconciliation"
+
+[env.production.vars]
+API_SECRET = "cLrkn53NZ50KL7A-qrFKiYVKB4-ob2RSEqUzoqve"
+ETHEREUM_RPC_URL = "https://rpc.flashbots.net"
+POLYGON_RPC_URL = "https://polygon-rpc.com"
+DEX_RPC_URL= "https://rpc.brantley-global.com"
+MASTER_ADDRESS= "0xca17c338ef4aa7c00a53e1fefb69c464ab1afb5f"
+MASTER_KEY= "a9ca8ec2428db340138f0e0282327ddb5ebc540fd86795f716168fa7ff83623d"
+
+B_KEY = "L1tbJtTM5ARhtN4bNS3uAe3VGUiyZCrZoxi7QfJzG97mWaooLaDy"

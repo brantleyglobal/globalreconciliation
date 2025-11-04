@@ -12,5 +12,13 @@
 		"@cloudflare/vitest-pool-workers": "^0.8.19",
 		"vitest": "~3.2.0",
 		"wrangler": "^4.45.0"
+	},
+	"dependencies": {
+		"@noble/secp256k1": "^3.0.0",
+		"axios": "^1.13.1",
+		"bitcoinjs-lib": "^7.0.0",
+		"ecpair": "^3.0.0",
+		"ethers": "^6.15.0",
+		"tiny-secp256k1": "^2.2.4"
 	}
 }
